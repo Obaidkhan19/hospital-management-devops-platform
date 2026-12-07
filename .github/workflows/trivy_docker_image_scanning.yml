@@ -3,8 +3,8 @@ name: trivy_docker_image_scanning
 
 on:
   push:
-  schedule:
-    - cron: "0 6 * * 1"
+  # schedule:
+  #   - cron: "0 6 * * 1"
   workflow_dispatch:
 
 permissions:
