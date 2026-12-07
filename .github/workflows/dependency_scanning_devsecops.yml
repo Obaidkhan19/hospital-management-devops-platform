@@ -41,8 +41,8 @@ name: dependency_devsecops
 
 on:
   push:  # it will run on push and also at that time
-  schedule:
-    - cron: "40 20 * * 5"      # every Monday, 04:00 UTC
+  # schedule:
+  #   - cron: "40 20 * * 5"      # every Monday, 04:00 UTC
  # workflow_dispatch:
 
 permissions:
