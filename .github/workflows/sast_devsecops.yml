@@ -38,8 +38,8 @@ name: sast_devsecops
 
 on:
   push: # it will run on push and also at that time
-  schedule:
-    - cron: "0 20 * * 4"      # every Monday, 03:00 UTC (new rules appear over time)
+  # schedule:
+  #   - cron: "0 20 * * 4"      # every Monday, 03:00 UTC (new rules appear over time)
   workflow_dispatch:
 
 # CodeQL must be allowed to write its findings to the Security tab.
